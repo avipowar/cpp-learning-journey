@@ -12,6 +12,8 @@ int main()
         if (n % d == 0)
         {
             prime = true;
+            cout << "avi" << endl;
+            break;
         }
     }
 
