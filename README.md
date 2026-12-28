@@ -41,3 +41,11 @@ My first C++ program.
 ## Fibonacci Number Check Flowchart
 
 ![Fibonacci Number Check Flowchart](./images/fibonacci-check.png)
+
+Time complexity N = 10⁶
+O(1) Excellent
+O(log N) Excellent
+O(N) Usually good
+O(N log N) Usually good
+O(N²) Usually too slow
+O(N³) Too slow
