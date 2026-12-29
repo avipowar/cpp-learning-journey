@@ -49,3 +49,14 @@ O(N) Usually good
 O(N log N) Usually good
 O(N²) Usually too slow
 O(N³) Too slow
+
+1. Constraints se time complexity kaise decide karein?
+   Ek general guideline dekho:
+   Maximum N Usually acceptable complexity
+   N ≤ 10 O(N!) or O(2^N)
+   N ≤ 20 O(2^N)
+   N ≤ 100 O(N³)
+   N ≤ 1,000 O(N²)
+   N ≤ 10⁵ O(N log N) or O(N)
+   N ≤ 10⁶ O(N log N) or O(N)
+   N ≤ 10⁸ O(N) approximately
