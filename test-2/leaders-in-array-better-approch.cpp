@@ -1,0 +1,43 @@
+#include <bits/stdc++.h>
+#include <climits>
+using namespace std;
+
+void Leaders(int arr[], int len)
+{
+    /* Don't write main().
+     * Don't read input, it is passed as function argument.
+     * Print your output exactly in the same format as shown.
+     * Don't print any extra line.
+     */
+    int leaders[len];
+    int j = 0;
+
+    int max = INT_MIN;
+
+    for (int i = len - 1; i >= 0; i--)
+    {
+        if (arr[i] >= max)
+        {
+            max = arr[i];
+            leaders[j] = max;
+            j++;
+        }
+    }
+
+    for (int i = j - 1; i >= 0; i--)
+    {
+        cout << leaders[i] << " ";
+    }
+}
+
+int main()
+{
+    int len;
+    cin >> len;
+    int arr[len];
+    for (int i = 0; i < len; i++)
+    {
+        cin >> arr[i];
+    }
+    Leaders(arr, len);
+}
